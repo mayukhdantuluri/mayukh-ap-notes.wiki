@@ -2,7 +2,12 @@ Welcome to the **mayukh-ap-notes** wiki!
 
 I am Mayukh Dantuluri (@mayukhdantuluri), the **Owner** of this repository and this website.
 
-2026-09-15 is when I first started this repository.
+
+***
+
+
+**2026-09-15**
+Repository first created.
 
 Most of this website will just be the main three front-end coding languages:
 * **HTML** = Hypertext Markup Language
