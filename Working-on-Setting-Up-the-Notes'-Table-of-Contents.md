@@ -9,8 +9,8 @@ I am Mayukh Dantuluri (@mayukhdantuluri), the **Owner** of this repository and t
 Repository first created.
 
 Most of this website will just be the main three front-end coding languages:
-* **HTML** = Hypertext Markup Language
-* **CSS** = Cascade Style Sheets
+* **HTML** = HyperText Markup Language
+* **CSS** = Cascading Style Sheets
 * **JS** = JavaScript
 
 For my first day of working on this project, this isn't a bad start. I managed to build a good homepage:
