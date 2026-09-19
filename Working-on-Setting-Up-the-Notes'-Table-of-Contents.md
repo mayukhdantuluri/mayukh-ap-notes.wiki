@@ -21,7 +21,7 @@ The message in the blue bar slides in from the right and goes out through the le
 
 **2026-09-18**
 
-Having just one legal warning on the blue sliding bar on the homepage didn't seem fun, so I added more messages that can be changed if I modify the messages in [mayukh-ap-notes/homepage/homepage-script.js](https://github.com/mayukhdantuluri/mayukh-ap-notes/blob/main/homepage/homepage-script.js)https://github.com/mayukhdantuluri/mayukh-ap-notes/blob/main/homepage/homepage-script.js
+Having just one legal warning on the blue sliding bar on the homepage didn't seem fun, so I added more messages that can be changed if I modify the messages in [mayukh-ap-notes/homepage/homepage-script.js](https://github.com/mayukhdantuluri/mayukh-ap-notes/blob/main/homepage/homepage-script.js)
 
 Buttons now glow, some even expand/shrink depending on whether you are hovering over them or not.
 
