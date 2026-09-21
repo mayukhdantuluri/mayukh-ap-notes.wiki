@@ -25,3 +25,10 @@ Having just one legal warning on the blue sliding bar on the homepage didn't see
 
 Buttons now glow, some even expand/shrink depending on whether you are hovering over them or not.
 
+***
+
+**2026-09-20**
+
+Finally have the chapters and topic names ready, so now it's time to focus on creating the notes.
+<img width="1106" height="914" alt="image" src="https://github.com/user-attachments/assets/25e02a04-8ad9-4c4e-8a22-fc2547f1b728" />
+<img width="1207" height="789" alt="image" src="https://github.com/user-attachments/assets/61dd0cbc-adc0-42ed-a957-be1d22a52b6f" />
